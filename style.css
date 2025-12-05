@@ -1,0 +1,47 @@
+.container{
+	width: 1200px;
+	max-width: 95%;
+	margin:0;
+	display: flex;
+	justify-content: space-between;
+	align-items: 
+
+
+}
+body{
+	background-color:#cbddeb;
+}
+.pesquisa{
+	background-color: white;
+	width: 20%;
+	height: 5vh;
+	flex-wrap: wrap;
+}
+.superior2{
+	width: 100%;
+	height: 15vh;
+	text-align: center;
+
+img{
+	width: 50%;
+	height: 50vh;
+	margin-top: 4vh;
+
+}
+.inferior1{
+	width: 100%;
+	height: 15vh;
+	justify-content: space-between;
+	flex direction: row;
+	margin-top: 4vh
+}
+.logo{
+	color:#96b5ce;
+	font-size: 32px;
+	letter-spacing: 2px;
+}
+.menu{
+	list-style: none;
+	display: flex;
+	gap:25px;
+}

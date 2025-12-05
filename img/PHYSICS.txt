@@ -1,0 +1,59 @@
+CREATE TABLE Administrador (
+    CPF char(12) not null,
+    Nome varchar(60),
+    senha varchar(24),
+    fk_Teste_Rapido_id_teste integer,
+    fk_Cronograma_id_cronograma integer,
+    PRIMARY KEY(CPF),
+    FOREIGN KEY (fk_Teste_Rapido_id_teste) REFERENCES Teste_Rapido (id_teste),
+    FOREIGN KEY (fk_Cronograma_id_cronograma) REFERENCES Cronograma (id_cronograma)
+);
+
+CREATE TABLE Professor (
+    CPF char(12) not null,
+    senha varchar(24),
+    fk_Teste_Rapido_id_teste integer,
+    fk_Cronograma_id_cronograma integer,
+    FOREIGN KEY (fk_Teste_Rapido_id_teste) REFERENCES Teste_Rapido (id_teste),
+    FOREIGN KEY (fk_Cronograma_id_cronograma) REFERENCES Cronograma (id_cronograma)
+);
+
+CREATE TABLE Aluno (
+    CPF char(12) not null,
+    Nome varchar(60),
+    senha varchar(24),
+    fk_Comentario_id_comentario integer,
+    fk_Testes_realizados_id_teste_feito integer,
+    PRIMARY KEY(CPF),
+    FOREIGN KEY (fk_Comentario_id_comentario) REFERENCES Comentario (id_comentario),
+    FOREIGN KEY (fk_Testes_realizados_id_teste_feito) REFERENCES Testes_realizados (id_teste_feito)
+);
+
+CREATE TABLE Teste_Rapido (
+    id_teste integer not null,
+    questoes varchar(400),
+    gabarito varchar(50),
+    PRIMARY KEY(id_teste)
+);
+
+CREATE TABLE Comentario (
+    id_comentario integer not null,
+    texto varchar(150),
+    PRIMARY KEY(id_comentario)
+);
+
+CREATE TABLE Cronograma (
+    id_cronograma integer not null,
+    data date,
+    horario time,
+    contexto varchar(1000),
+    fk_Comentario_id_comentario integer
+    PRIMARY KEY(id_cronograma),
+    FOREIGN KEY (fk_Comentario_id_comentario) REFERENCES Comentario (id_comentario)
+);
+
+CREATE TABLE Testes_realizados (
+    id_teste_feito integer not null,
+    respostas varchar(50)
+    PRIMARY KEY(id_teste_feito)
+);

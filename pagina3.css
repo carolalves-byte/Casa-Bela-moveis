@@ -1,0 +1,102 @@
+.logo img{
+    width: 100px;
+    border-radius: 50%;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #96B5CE;
+}
+nav a{
+    margin: 15px;
+    font-size: 18px;
+ 
+}
+.pesquisa input{
+    padding: 12px;
+    border-radius: 6px;
+}
+body{
+    background-color: #CBDDEB;
+    margin: 0;
+}
+.login{
+    background-color: #E4E0E0;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 30px auto; 
+}
+.login h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.login p{
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+.login label{
+    display: block;
+    text-align: left;
+    margin: 5px;
+    font-weight: bold;
+}
+.login input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 10px;
+    border-radius: 5px; 
+}
+.esqueci{
+    display: block;
+    text-align: left;
+    margin-bottom: 15px;
+    font-size: 12px;
+    color: black;  
+}
+.bnt{
+    width: 100%;
+    background: #8ab0d2; 
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer; 
+    font-size: 15px
+}
+.criar{
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    border: 1px;
+    border-radius: 6px;
+    color: white; 
+}
+.cadastro{
+    margin: 15px;
+    font-size: 14px;
+}
+.rodape{
+    text-align: left;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #96B5CE;
+    font-size: 14px;
+    width: 100%;
+}
+.titulo{
+    margin: 25px auto;
+    width: content;
+    background: #b2ccdb;
+    padding: 30px;
+    border-radius: 10px;
+    font-size: 24px;
+    align-items: center;
+}
+h2{
+    align-items: center;
+}
